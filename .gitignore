@@ -9,6 +9,6 @@ wheels/
 # Virtual environments
 .venv
 
-conecction_postgres
+conecction_postgres.py
 
 .env
